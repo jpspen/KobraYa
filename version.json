@@ -1,11 +1,7 @@
 {
-  "latest_version": "1.0",
+  "latest_version": "1.1",
   "paid_update": false,
-  "allowed_plans": [
-    "BASIC",
-    "PRO",
-    "ENTERPRISE"
-  ],
-  "download_url": "https://github.com/jpspen/KobraYa/releases/latest/download/KobraYa_Instalador.exe",
-  "changelog": "Lanzamiento inicial KobraYa POS v1.0"
+  "allowed_plans": ["BASIC", "PRO", "ENTERPRISE"],
+  "download_url": "https://github.com/jpspen/KobraYa/releases/download/v1.1/KobraYa_Instalador.exe",
+  "changelog": "Actualización de seguridad. Instala la nueva versión y activa la clave actualizada."
 }
