@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KobraYa POS — Sistema de Cobro para Negocios, Kioskos y Restaurantes</title>
+  <meta name="description" content="KobraYa POS: punto de venta rápido, personalizable, Multi-PC sin servidores caros, control de stock, mesas e impresión de tickets." />
+  <link rel="icon" type="image/png" href="assets/cobra_icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <img src="assets/logo.png" alt="KobraYa" class="brand-logo" />
+      </a>
+      <nav class="nav-links">
+        <a href="#funciones">Funciones</a>
+        <a href="#rubros">Rubros</a>
+        <a href="#planes">Planes</a>
+        <a href="#faq">Preguntas</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="#planes" class="btn btn-ghost">Ver Planes</a>
+        <a href="#descargar" class="btn btn-primary">Probar Demo Gratis</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <div class="badge">
+          <img src="assets/cobra_icon.png" alt="" class="badge-icon" />
+          <span>Nuevo KobraYa v1.0 para Windows</span>
+        </div>
+        <h1>Cobra más rápido, controla tu stock y gestiona varias cajas a la vez.</h1>
+        <p class="hero-sub">
+          El sistema de punto de venta pensado para <strong>kioskos, restaurantes, almacenes y tiendas</strong>.
+          Instalación en 1 minuto, funciona sin internet y se adapta automáticamente a tu rubro.
+        </p>
+        <div class="hero-cta">
+          <a href="#descargar" class="btn btn-accent btn-lg">Descargar Demo Gratis</a>
+          <a href="#planes" class="btn btn-outline btn-lg">Ver Licencias</a>
+        </div>
+        <div class="hero-trust">
+          <span>✔ Sin abonos obligatorios</span>
+          <span>✔ Impresora térmica y común</span>
+          <span>✔ Multi-PC por Red o Drive</span>
+        </div>
+      </div>
+
+      <!-- MOCKUP INTERACTIVO DEL SISTEMA -->
+      <div class="mockup-wrap">
+        <div class="mockup-tabs">
+          <button class="m-tab active" data-mode="kiosko">Modo Kiosko</button>
+          <button class="m-tab" data-mode="restaurante">Modo Restaurante</button>
+          <button class="m-tab" data-mode="admin">Panel Master</button>
+        </div>
+        <div class="mockup-window">
+          <div class="mockup-topbar">
+            <div class="m-left">
+              <img src="assets/cobra_icon.png" alt="" class="m-ico" />
+              <span id="m-title">Mi Kiosko • Punto de Venta</span>
+            </div>
+            <div class="m-pills">
+              <span class="m-pill">Caja-1</span>
+              <span class="m-pill m-pill-red">Salir</span>
+            </div>
+          </div>
+          <div class="mockup-body" id="mockup-content">
+            <!-- Renderizado por script.js -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RUBROS -->
+  <section id="rubros" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Se adapta a tu negocio desde el primer clic</h2>
+        <p>Al instalar KobraYa eliges tu rubro y el sistema oculta lo que no usas y precarga tus categorías.</p>
+      </div>
+      <div class="cards-3">
+        <div class="card card-emerald">
+          <div class="card-dot dot-emerald"></div>
+          <h3>Kiosko &amp; Almacén</h3>
+          <p>Interfaz limpia enfocada en velocidad: lector de código de barras, cobro rápido con vuelto y alertas de stock mínimo.</p>
+          <ul>
+            <li>Sin botones innecesarios en caja</li>
+            <li>Búsqueda instantánea por SKU o nombre</li>
+            <li>Control de turnos y arqueo de caja</li>
+          </ul>
+        </div>
+        <div class="card card-orange">
+          <div class="card-dot dot-orange"></div>
+          <h3>Restaurante &amp; Bar</h3>
+          <p>Activa el control de mesas independientes, notas de preparación para cocina y cierre de cuenta por mesa.</p>
+          <ul>
+            <li>Gestión de mesas y pedidos para llevar</li>
+            <li>Notas por producto (ej. sin cebolla)</li>
+            <li>Tickets claros con detalle completo</li>
+          </ul>
+        </div>
+        <div class="card card-blue">
+          <div class="card-dot dot-blue"></div>
+          <h3>Tienda &amp; Showroom</h3>
+          <p>Organiza indumentaria, calzado o accesorios con precios de costo/venta, descuentos en caja y reportes exportables.</p>
+          <ul>
+            <li>Múltiples medios de pago y mixto</li>
+            <li>Descuentos directos al cobrar</li>
+            <li>Exportación de ventas a Excel (CSV)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FUNCIONES -->
+  <section id="funciones" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>Todo lo que necesitas para tener el control</h2>
+        <p>Diseñado para que cualquier cajero lo use en 5 minutos y el dueño tenga el control total.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feat">
+          <h4>Usuarios Master y Cajeros con PIN</h4>
+          <p>El dueño gestiona precios, costos, stock y reportes. Los cajeros solo cobran e imprimen tickets.</p>
+        </div>
+        <div class="feat">
+          <h4>Multi-PC sin servidores caros</h4>
+          <p>Comparte el catálogo entre varias cajas por Red Local (LAN) o Google Drive. Si cambias un precio, todas las cajas se actualizan solas.</p>
+        </div>
+        <div class="feat">
+          <h4>Tickets térmicos y vista previa</h4>
+          <p>Compatible con impresoras térmicas de 58mm/80mm o impresoras comunes de Windows, con logo y datos del comercio.</p>
+        </div>
+        <div class="feat">
+          <h4>Totalmente personalizable</h4>
+          <p>Configura nombre del local, dirección, moneda, IVA, colores, pie de ticket y rubro en segundos.</p>
+        </div>
+        <div class="feat">
+          <h4>Apertura y cierre de caja</h4>
+          <p>Registra efectivo inicial, ventas por medio de pago y calcula automáticamente el efectivo esperado al cerrar turno.</p>
+        </div>
+        <div class="feat">
+          <h4>Reportes y stock bajo</h4>
+          <p>Visualiza ventas del día, ticket promedio, recaudación total y productos con poco stock al instante.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANES -->
+  <section id="planes" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Elige el plan ideal para tu comercio</h2>
+        <p>Empieza gratis con la Demo y activa tu licencia cuando estés listo.</p>
+        <div class="billing-toggle">
+          <button class="t-btn active" data-billing="lifetime">Licencia Única (Vitalicia)</button>
+          <button class="t-btn" data-billing="annual">Plan Anual</button>
+        </div>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="price-card">
+          <span class="p-tag">Para probar</span>
+          <h3>Demo Gratuita</h3>
+          <div class="price" data-lifetime="$0" data-annual="$0">$0</div>
+          <p class="p-desc">Prueba todas las pantallas en tu PC antes de comprar.</p>
+          <ul>
+            <li>Hasta 20 productos en catálogo</li>
+            <li>Modo Kiosko y Restaurante</li>
+            <li>Impresión de tickets (con pie Demo)</li>
+          </ul>
+          <a href="#descargar" class="btn btn-outline btn-full">Descargar Demo</a>
+        </div>
+
+        <div class="price-card">
+          <span class="p-tag">1 Caja</span>
+          <h3>Basic</h3>
+          <div class="price" data-lifetime="$39.000" data-annual="$24.000">$39.000</div>
+          <p class="p-desc">Ideal para un comercio con una sola computadora.</p>
+          <ul>
+            <li>Hasta 500 productos</li>
+            <li>Ticket sin marca Demo</li>
+            <li>Exportación de reportes a Excel/CSV</li>
+          </ul>
+          <button class="btn btn-primary btn-full buy-btn" data-plan="BASIC">Solicitar Basic</button>
+        </div>
+
+        <div class="price-card price-featured">
+          <span class="p-tag p-tag-accent">Más elegido</span>
+          <h3>Pro Multi-PC</h3>
+          <div class="price" data-lifetime="$69.000" data-annual="$42.000">$69.000</div>
+          <p class="p-desc">Para negocios en crecimiento, bares o locales con varias cajas.</p>
+          <ul>
+            <li>Hasta 10.000 productos</li>
+            <li>Sincronización Multi-PC (Red o Drive)</li>
+            <li>Modo Restaurante (Mesas + Notas)</li>
+            <li>Reportes y cierres de caja avanzados</li>
+          </ul>
+          <button class="btn btn-accent btn-full buy-btn" data-plan="PRO">Solicitar Pro</button>
+        </div>
+
+        <div class="price-card">
+          <span class="p-tag">Sin límites</span>
+          <h3>Enterprise</h3>
+          <div class="price" data-lifetime="$99.000" data-annual="$60.000">$99.000</div>
+          <p class="p-desc">Capacidad ilimitada y actualizaciones prioritarias incluidas.</p>
+          <ul>
+            <li>Productos y cajas ilimitadas</li>
+            <li>Multi-PC + Modo Restaurante</li>
+            <li>Actualizaciones prioritarias</li>
+          </ul>
+          <button class="btn btn-primary btn-full buy-btn" data-plan="ENTERPRISE">Solicitar Enterprise</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESCARGA -->
+  <section id="descargar" class="section section-alt">
+    <div class="container download-box">
+      <div>
+        <h2>Descarga KobraYa POS para Windows</h2>
+        <p>Instalador oficial v1.0 (64-bit). Incluye todos los rubros precargados y modo Demo gratuito.</p>
+      </div>
+      <div class="download-actions">
+        <!-- Cambia el href por tu link real de Google Drive / GitHub / Hosting cuando lo subas -->
+        <a href="../dist/KobraYa_Instalador.exe" download class="btn btn-accent btn-lg">
+          Descargar KobraYa_Instalador.exe
+        </a>
+        <span class="small-note">Windows 10 / Windows 11 • Instalación en 1 minuto</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section">
+    <div class="container faq-container">
+      <div class="section-head">
+        <h2>Preguntas frecuentes</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q">¿Necesito internet para cobrar? <span>+</span></button>
+          <div class="faq-a">No. KobraYa funciona 100% offline en tu computadora (y también en red local entre varias cajas aunque se corte internet).</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">¿Cómo funciona la conexión Multi-PC? <span>+</span></button>
+          <div class="faq-a">Solo compartes la carpeta de datos por Red Local de Windows o por Google Drive. Cada caja guarda sus ventas sin pisarse y los precios actualizados por el Master se reflejan automáticamente.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">¿Sirve con lector de código de barras e impresora térmica? <span>+</span></button>
+          <div class="faq-a">Sí. Cualquier lector USB funciona directo en el buscador y puedes imprimir tickets en impresoras térmicas de 58mm/80mm o impresoras comunes de Windows.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">¿Cómo activo mi licencia cuando compro un plan? <span>+</span></button>
+          <div class="faq-a">Al abonar recibes tu clave única (ej. VP-PRO-LIFETIME-...). La pegas en el instalador o en Admin → Licencia y se desbloquea al instante.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="f-brand">
+        <img src="assets/cobra_icon.png" alt="KobraYa" class="f-ico" />
+        <span><strong>KobraYa POS</strong> — Sistema de Cobro</span>
+      </div>
+      <p class="f-copy">© 2026 Juan Pablo Spengler. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
